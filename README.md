@@ -4,7 +4,7 @@
 
 ## Стек
 
-- C#, .NET 11, WinForms
+- C#, .NET 11, WPF
 - Entity Framework Core 11 (SQL Server)
 - MS SQL Server Express
 
